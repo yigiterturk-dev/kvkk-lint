@@ -5,7 +5,7 @@ Bir web sitesini dışarıdan tarayıp KVKK, çerez onayı, ticari ileti (İYS) 
 *A command-line linter that checks a website against Turkish privacy and e-commerce rules (KVKK, cookie consent, commercial e-mail consent, distance-sales disclosures).*
 
 ```sh
-npx kvkk-lint ornek.com.tr
+npx github:yigiterturk-dev/kvkk-lint ornek.com.tr
 ```
 
 ```

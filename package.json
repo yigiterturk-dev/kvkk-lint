@@ -3,16 +3,36 @@
   "version": "0.1.0",
   "description": "KVKK, çerez onayı, İYS/ticari ileti ve e-ticaret bilgilendirme ön taraması. Turkish privacy-law (KVKK) compliance linter for websites.",
   "type": "module",
-  "bin": { "kvkk-lint": "dist/cli.js" },
-  "files": ["dist", "README.md", "LICENSE"],
-  "engines": { "node": ">=20" },
+  "bin": {
+    "kvkk-lint": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "build": "rm -rf dist && tsc -p tsconfig.json && chmod +x dist/cli.js",
     "test": "vitest run",
     "typecheck": "tsc --noEmit -p tsconfig.json",
-    "prepublishOnly": "npm test && npm run build"
+    "prepublishOnly": "npm test && npm run build",
+    "prepare": "npm run build"
   },
-  "keywords": ["kvkk", "gdpr", "privacy", "cookie-consent", "cerez", "iys", "compliance", "turkey", "lint", "cli"],
+  "keywords": [
+    "kvkk",
+    "gdpr",
+    "privacy",
+    "cookie-consent",
+    "cerez",
+    "iys",
+    "compliance",
+    "turkey",
+    "lint",
+    "cli"
+  ],
   "license": "MIT",
   "dependencies": {
     "node-html-parser": "^6.1.13",
